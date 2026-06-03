@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: interesting-anand-403f38d6c6-srv
+  namespace: apps-release
+spec:
+  selector:
+    app: interesting-anand-403f38d6c6
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
